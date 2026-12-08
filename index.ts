@@ -1,1 +1,2 @@
-console.log("Hello via Bun!");
+// comment
+console.log("Hello via Bun!"); 
